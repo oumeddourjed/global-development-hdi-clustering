@@ -1,7 +1,6 @@
-[READ_ME.txt](https://github.com/user-attachments/files/36775595/READ_ME.txt)
 # Unsupervised Clustering of Global Socioeconomic Indicators vs. UNDP Human Development Index (2013–2017)
 
-**Authors:** Oumeddour Mountasser Djed  
+**Authors:** Oumeddour Djed, Sahbi Omar, Houach Abdenour  
 
 ---
 

@@ -1,0 +1,5 @@
+Experiment,Features,Elbow Method (K),Silhouette (K),Ward Dendrogram (K),Selected K,Decision Basis
+E1,1,4,2,2,2,Majority consensus (Silhouette + Ward)
+E2,15,4,2,2,2,Majority consensus (Silhouette + Ward)
+E3,40,5,2,2,2,Majority consensus (Silhouette + Ward)
+E4,68,5,4,3,4,All 3 disagreed -> Silhouette fallback

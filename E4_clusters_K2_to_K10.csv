@@ -1,0 +1,194 @@
+Country_Code,Country_Name,UNDP_HDI,HDI_Category,Cluster_K2,Cluster_K3,Cluster_K4,Cluster_K5,Cluster_K6,Cluster_K7,Cluster_K8,Cluster_K9,Cluster_K10
+AFG,Afghanistan,0.4952,Low Human Development,0,0,1,0,3,2,1,3,0
+AGO,Angola,0.5932,Medium Human Development,0,0,1,0,4,0,0,7,8
+ALB,Albania,0.7964,High Human Development,0,1,0,1,0,5,6,6,6
+AND,Andorra,0.8684,Very High Human Development,1,1,0,1,0,5,4,1,5
+ARE,United Arab Emirates,0.8602000000000001,Very High Human Development,1,2,2,4,1,3,5,0,7
+ARG,Argentina,0.8568,Very High Human Development,1,2,3,2,4,4,7,8,6
+ARM,Armenia,0.7766,High Human Development,0,1,0,1,0,5,6,6,6
+ATG,Antigua and Barbuda,0.8395999999999999,Very High Human Development,0,1,0,1,5,5,4,4,4
+AUS,Australia,0.9378,Very High Human Development,1,2,3,3,2,6,2,8,9
+AUT,Austria,0.9192,Very High Human Development,1,2,3,3,2,6,3,2,9
+AZE,Azerbaijan,0.768,High Human Development,1,2,3,2,0,4,6,6,6
+BDI,Burundi,0.43220000000000003,Low Human Development,0,0,1,0,3,2,0,5,0
+BEL,Belgium,0.9328,Very High Human Development,1,2,3,3,2,6,3,2,9
+BEN,Benin,0.5086,Low Human Development,0,0,1,0,3,2,0,5,0
+BFA,Burkina Faso,0.4196,Low Human Development,0,0,1,0,3,2,0,5,0
+BGD,Bangladesh,0.615,Medium Human Development,1,0,1,2,4,4,7,6,1
+BGR,Bulgaria,0.8228,Very High Human Development,1,2,3,3,0,5,3,2,5
+BHR,Bahrain,0.8612,Very High Human Development,1,2,2,4,1,3,5,0,7
+BHS,Bahamas,0.8074,Very High Human Development,1,1,0,1,0,5,4,1,5
+BIH,Bosnia and Herzegovina,0.7692,High Human Development,1,1,0,1,0,5,6,6,5
+BLR,Belarus,0.8248,Very High Human Development,1,2,3,2,0,4,6,6,6
+BLZ,Belize,0.723,High Human Development,0,1,0,1,5,1,4,4,4
+BOL,Bolivia (Plurinational State of),0.7066,High Human Development,0,2,3,2,0,4,6,6,6
+BRA,Brazil,0.7652,High Human Development,1,2,3,2,4,6,7,8,9
+BRB,Barbados,0.8008000000000001,Very High Human Development,1,1,0,1,0,5,4,1,5
+BRN,Brunei Darussalam,0.8394,Very High Human Development,1,2,2,4,1,0,6,0,5
+BTN,Bhutan,0.6364,Medium Human Development,0,1,0,1,5,1,4,7,8
+BWA,Botswana,0.6902,Medium Human Development,1,1,0,1,0,0,6,7,8
+CAF,Central African Republic,0.3574,Low Human Development,0,0,1,0,3,2,0,3,3
+CAN,Canada,0.9324,Very High Human Development,1,2,3,3,2,6,2,8,9
+CHE,Switzerland,0.9568,Very High Human Development,1,2,3,3,2,6,2,2,9
+CHL,Chile,0.8539999999999999,Very High Human Development,1,2,3,2,2,6,7,8,6
+CHN,China,0.7496,High Human Development,1,2,3,2,2,6,2,8,9
+CIV,Côte d'Ivoire,0.5172000000000001,Low Human Development,0,0,1,0,3,2,0,5,0
+CMR,Cameroon,0.5718,Medium Human Development,0,0,1,0,3,2,0,5,0
+COD,Congo (Democratic Republic of the),0.4756,Low Human Development,0,0,1,0,3,2,0,5,0
+COG,Congo,0.6374000000000001,Medium Human Development,0,1,2,4,1,0,6,7,8
+COL,Colombia,0.7672000000000001,High Human Development,1,2,3,2,4,4,7,8,6
+COM,Comoros,0.5658,Medium Human Development,0,0,1,0,5,1,1,3,3
+CPV,Cabo Verde,0.6602,Medium Human Development,0,1,0,1,5,1,4,4,4
+CRI,Costa Rica,0.8028000000000001,Very High Human Development,1,2,3,2,0,5,6,6,6
+CUB,Cuba,0.7688,High Human Development,1,2,3,2,0,4,7,6,6
+CYP,Cyprus,0.883,Very High Human Development,1,1,0,1,0,5,3,1,5
+CZE,Czechia,0.8992000000000001,Very High Human Development,1,2,3,3,2,6,3,2,9
+DEU,Germany,0.9484,Very High Human Development,1,2,3,3,2,6,2,8,9
+DJI,Djibouti,0.4678,Low Human Development,0,1,0,1,5,1,4,4,4
+DMA,Dominica,0.744,High Human Development,0,1,0,1,5,1,4,4,4
+DNK,Denmark,0.945,Very High Human Development,1,2,3,3,2,6,3,2,9
+DOM,Dominican Republic,0.7502,High Human Development,1,2,3,2,0,4,6,6,6
+DZA,Algeria,0.737,High Human Development,1,2,3,2,4,0,7,6,6
+ECU,Ecuador,0.7608,High Human Development,1,2,3,2,0,4,6,6,6
+EGY,Egypt,0.7066,High Human Development,1,2,3,2,4,4,7,6,6
+ERI,Eritrea,0.48419999999999996,Low Human Development,0,0,1,0,3,2,0,5,0
+ESP,Spain,0.8946,Very High Human Development,1,2,3,3,2,6,2,8,9
+EST,Estonia,0.8888,Very High Human Development,1,1,0,3,0,5,3,2,5
+ETH,Ethiopia,0.4558,Low Human Development,0,0,1,0,3,2,0,5,0
+FIN,Finland,0.938,Very High Human Development,1,2,3,3,2,6,3,2,9
+FJI,Fiji,0.7158,High Human Development,0,1,0,1,5,1,4,4,4
+FRA,France,0.9019999999999999,Very High Human Development,1,2,3,3,2,6,2,8,9
+FSM,Micronesia (Federated States of),0.6043999999999999,Medium Human Development,0,1,0,1,5,1,4,4,4
+GAB,Gabon,0.7186,High Human Development,0,1,2,4,1,0,6,7,8
+GBR,United Kingdom,0.933,Very High Human Development,1,2,3,3,2,6,2,8,9
+GEO,Georgia,0.806,Very High Human Development,1,1,0,1,0,5,6,6,5
+GHA,Ghana,0.5868,Medium Human Development,0,0,1,0,3,4,0,5,1
+GIN,Guinea,0.465,Low Human Development,0,0,1,0,3,2,0,3,0
+GMB,Gambia,0.4826,Low Human Development,0,0,1,0,3,2,1,3,3
+GNB,Guinea-Bissau,0.4806,Low Human Development,0,0,1,0,3,2,0,3,3
+GNQ,Equatorial Guinea,0.6544000000000001,Medium Human Development,0,1,2,4,1,0,6,7,8
+GRC,Greece,0.8848,Very High Human Development,1,2,3,3,0,6,3,2,5
+GRD,Grenada,0.7812,High Human Development,0,1,0,1,5,1,4,4,4
+GTM,Guatemala,0.642,Medium Human Development,0,0,1,2,4,4,1,6,6
+GUY,Guyana,0.6832,Medium Human Development,0,1,0,1,5,1,6,7,8
+HND,Honduras,0.6098,Medium Human Development,0,0,1,2,0,4,6,6,6
+HRV,Croatia,0.8528,Very High Human Development,1,2,3,3,0,5,3,2,5
+HTI,Haiti,0.552,Medium Human Development,0,0,1,0,3,2,1,3,0
+HUN,Hungary,0.8497999999999999,Very High Human Development,1,2,3,3,2,6,3,2,9
+IDN,Indonesia,0.7001999999999999,High Human Development,1,2,3,2,4,4,7,8,1
+IND,India,0.6332,Medium Human Development,1,2,3,2,4,4,7,8,1
+IRL,Ireland,0.9288000000000001,Very High Human Development,1,2,3,3,2,6,3,2,9
+IRN,Iran (Islamic Republic of),0.7922,High Human Development,1,2,3,2,4,4,7,6,6
+IRQ,Iraq,0.6742000000000001,Medium Human Development,1,2,3,2,4,0,6,6,6
+ISL,Iceland,0.9561999999999999,Very High Human Development,1,2,3,3,0,5,3,2,5
+ISR,Israel,0.9032,Very High Human Development,1,2,3,3,2,6,2,2,9
+ITA,Italy,0.8914,Very High Human Development,1,2,3,3,2,6,2,8,9
+JAM,Jamaica,0.713,High Human Development,0,1,0,1,0,5,6,6,6
+JOR,Jordan,0.7438,High Human Development,1,2,3,2,0,0,6,6,6
+JPN,Japan,0.9162000000000001,Very High Human Development,1,2,3,3,2,6,2,8,9
+KAZ,Kazakhstan,0.8168,Very High Human Development,1,2,3,2,4,4,7,6,6
+KEN,Kenya,0.5843999999999999,Medium Human Development,0,0,1,0,3,2,0,5,0
+KGZ,Kyrgyzstan,0.6952,Medium Human Development,0,1,0,1,0,4,6,6,6
+KHM,Cambodia,0.5642,Medium Human Development,0,0,1,0,3,2,0,5,1
+KIR,Kiribati,0.6216,Medium Human Development,0,1,0,1,5,1,4,4,3
+KNA,Saint Kitts and Nevis,0.8286,Very High Human Development,0,1,0,1,5,5,4,4,4
+KOR,Korea (Republic of),0.9138,Very High Human Development,1,2,3,3,2,6,2,8,9
+KWT,Kuwait,0.8276,Very High Human Development,1,2,2,4,1,3,5,0,7
+LAO,Lao People's Democratic Republic,0.6018,Medium Human Development,0,0,1,0,3,2,0,5,0
+LBN,Lebanon,0.765,High Human Development,1,2,3,2,0,4,6,6,6
+LBR,Liberia,0.48319999999999996,Low Human Development,0,0,1,0,3,2,0,5,0
+LBY,Libya,0.7338,High Human Development,1,2,3,2,1,0,6,6,6
+LCA,Saint Lucia,0.7522,High Human Development,0,1,0,1,5,1,4,4,4
+LIE,Liechtenstein,0.9246000000000001,Very High Human Development,1,1,0,1,0,5,6,1,5
+LKA,Sri Lanka,0.7698,High Human Development,1,2,3,2,4,4,7,6,6
+LSO,Lesotho,0.517,Low Human Development,0,1,0,1,5,1,1,3,8
+LTU,Lithuania,0.8720000000000001,Very High Human Development,1,2,3,3,0,5,3,2,5
+LUX,Luxembourg,0.917,Very High Human Development,1,2,3,3,0,5,3,1,5
+LVA,Latvia,0.8597999999999999,Very High Human Development,1,1,3,3,0,5,3,2,5
+MAR,Morocco,0.657,Medium Human Development,1,2,3,2,0,4,7,6,6
+MCO,Monaco,0.7444,High Human Development,1,1,0,1,0,5,4,1,5
+MDA,Moldova (Republic of),0.7622,High Human Development,0,1,0,1,0,4,6,6,6
+MDG,Madagascar,0.5008,Low Human Development,0,0,1,0,3,2,0,5,0
+MDV,Maldives,0.7247999999999999,High Human Development,0,1,0,1,5,1,4,4,4
+MEX,Mexico,0.7732,High Human Development,1,2,3,2,2,6,7,8,9
+MHL,Marshall Islands,0.6891999999999999,Medium Human Development,0,1,0,1,5,1,4,4,4
+MKD,North Macedonia,0.7944000000000001,High Human Development,1,1,0,1,0,5,6,6,5
+MLI,Mali,0.41259999999999997,Low Human Development,0,0,1,0,3,2,0,5,0
+MLT,Malta,0.89,Very High Human Development,1,1,0,1,0,5,3,1,5
+MMR,Myanmar,0.5660000000000001,Medium Human Development,0,0,1,0,3,2,0,5,1
+MNE,Montenegro,0.8362,Very High Human Development,0,1,0,1,5,5,4,4,5
+MNG,Mongolia,0.7525999999999999,High Human Development,0,1,0,0,0,4,6,7,8
+MOZ,Mozambique,0.4542,Low Human Development,0,0,1,0,3,2,0,5,0
+MRT,Mauritania,0.5482,Low Human Development,0,0,1,0,3,2,1,7,8
+MUS,Mauritius,0.7914000000000001,High Human Development,1,1,0,1,0,5,6,1,5
+MWI,Malawi,0.5024,Low Human Development,0,0,1,0,3,2,0,3,0
+MYS,Malaysia,0.7996000000000001,High Human Development,1,2,3,3,2,6,2,8,9
+NAM,Namibia,0.6284,Medium Human Development,0,1,0,1,5,1,6,7,8
+NER,Niger,0.3738,Low Human Development,0,0,1,0,3,2,0,5,0
+NGA,Nigeria,0.5274,Low Human Development,0,0,1,0,4,4,0,5,1
+NIC,Nicaragua,0.6786000000000001,Medium Human Development,0,0,0,2,0,4,6,6,6
+NLD,Netherlands,0.9404,Very High Human Development,1,2,3,3,2,6,2,2,9
+NOR,Norway,0.959,Very High Human Development,1,2,3,3,2,6,3,2,9
+NPL,Nepal,0.5773999999999999,Medium Human Development,0,0,1,2,4,4,1,6,6
+NRU,Nauru,0.659,Medium Human Development,0,1,0,1,5,1,4,4,4
+NZL,New Zealand,0.9346,Very High Human Development,1,2,3,3,2,6,3,2,9
+OMN,Oman,0.8378,Very High Human Development,1,2,2,4,1,3,5,0,7
+PAK,Pakistan,0.5266,Low Human Development,0,0,1,2,4,4,7,6,1
+PAN,Panama,0.805,Very High Human Development,1,2,3,3,0,5,6,6,5
+PER,Peru,0.7676000000000001,High Human Development,1,2,3,2,4,4,7,6,6
+PHL,Philippines,0.69,Medium Human Development,1,2,3,2,4,4,7,8,1
+PLW,Palau,0.7992000000000001,High Human Development,0,1,0,1,5,1,4,4,4
+PNG,Papua New Guinea,0.5408000000000001,Low Human Development,0,0,1,0,3,2,0,5,8
+POL,Poland,0.8782,Very High Human Development,1,2,3,3,2,6,2,8,9
+PRK,Korea (Democratic People's Rep. of),0.7444,High Human Development,0,0,3,2,0,4,6,6,6
+PRT,Portugal,0.8565999999999999,Very High Human Development,1,2,3,3,2,6,3,2,9
+PRY,Paraguay,0.7354,High Human Development,0,2,3,2,0,4,6,6,6
+QAT,Qatar,0.8614,Very High Human Development,1,2,2,4,1,3,5,0,7
+ROU,Romania,0.8230000000000001,Very High Human Development,1,2,3,2,0,6,3,6,6
+RUS,Russian Federation,0.8333999999999999,Very High Human Development,1,2,3,2,2,6,7,8,9
+RWA,Rwanda,0.5244,Low Human Development,0,0,1,0,3,2,1,3,0
+SAU,Saudi Arabia,0.8496,Very High Human Development,1,2,2,4,1,3,5,0,7
+SDN,Sudan,0.49800000000000005,Low Human Development,0,0,1,0,3,2,1,3,2
+SEN,Senegal,0.5108,Low Human Development,0,0,1,0,3,2,1,5,0
+SGP,Singapore,0.9344000000000001,Very High Human Development,1,2,3,3,2,6,2,2,9
+SLB,Solomon Islands,0.5771999999999999,Medium Human Development,0,0,1,0,3,1,0,5,3
+SLE,Sierra Leone,0.4384,Low Human Development,0,0,1,0,3,2,1,3,0
+SLV,El Salvador,0.6668000000000001,Medium Human Development,1,1,0,2,0,5,6,6,6
+SMR,San Marino,0.898,Very High Human Development,1,1,0,1,0,5,4,1,5
+SOM,Somalia,0.7444,High Human Development,0,0,1,0,3,2,1,3,0
+SRB,Serbia,0.8006,Very High Human Development,1,2,3,2,0,5,6,6,6
+SSD,South Sudan,0.328,Low Human Development,0,0,1,0,3,2,0,3,2
+STP,Sao Tome and Principe,0.6038,Medium Human Development,0,1,0,1,5,1,4,4,4
+SUR,Suriname,0.7156,High Human Development,0,1,0,1,5,1,6,7,8
+SVK,Slovakia,0.8614,Very High Human Development,1,2,3,3,0,5,3,2,5
+SVN,Slovenia,0.9109999999999999,Very High Human Development,1,2,3,3,0,5,3,2,5
+SWE,Sweden,0.9448000000000001,Very High Human Development,1,2,3,3,2,6,2,2,9
+SWZ,Eswatini (Kingdom of),0.6054,Medium Human Development,0,1,0,1,5,1,6,3,8
+SYC,Seychelles,0.8219999999999998,Very High Human Development,0,1,0,1,5,1,4,4,4
+SYR,Syrian Arab Republic,0.556,Medium Human Development,0,0,1,2,4,4,1,6,2
+TCD,Chad,0.39720000000000005,Low Human Development,0,0,1,0,3,2,0,5,0
+TGO,Togo,0.5212,Low Human Development,0,0,1,0,3,2,0,5,0
+THA,Thailand,0.782,High Human Development,1,2,3,3,2,6,2,8,9
+TJK,Tajikistan,0.6594,Medium Human Development,0,0,1,0,3,4,1,6,6
+TKM,Turkmenistan,0.7242,High Human Development,1,2,3,2,0,4,6,6,6
+TLS,Timor-Leste,0.63,Medium Human Development,0,1,0,1,5,1,4,4,3
+TON,Tonga,0.7448,High Human Development,0,1,0,1,5,1,4,4,4
+TTO,Trinidad and Tobago,0.8054,Very High Human Development,1,2,3,3,0,5,6,2,5
+TUN,Tunisia,0.729,High Human Development,1,2,3,2,0,4,6,6,6
+TUR,Türkiye,0.819,Very High Human Development,1,2,3,2,2,6,7,8,9
+TUV,Tuvalu,0.6574,Medium Human Development,0,1,0,1,5,1,4,4,4
+TZA,Tanzania (United Republic of),0.522,Low Human Development,0,0,1,0,3,2,0,5,0
+UGA,Uganda,0.5456000000000001,Low Human Development,0,0,1,0,3,2,0,5,0
+UKR,Ukraine,0.784,High Human Development,1,2,3,2,4,4,7,6,6
+URY,Uruguay,0.8187999999999999,Very High Human Development,1,2,3,2,0,4,6,6,6
+USA,United States,0.9278000000000001,Very High Human Development,1,2,3,3,2,6,2,8,9
+UZB,Uzbekistan,0.7081999999999999,High Human Development,0,0,1,2,4,4,7,6,6
+VCT,Saint Vincent and the Grenadines,0.7656000000000001,High Human Development,0,1,0,1,5,1,4,4,4
+VEN,Venezuela (Bolivarian Republic of),0.7642,High Human Development,1,2,3,2,4,4,7,6,2
+VNM,Viet Nam,0.7167999999999999,High Human Development,1,2,3,2,2,4,7,8,1
+VUT,Vanuatu,0.5995999999999999,Medium Human Development,0,1,0,1,5,1,4,4,4
+WSM,Samoa,0.7087999999999999,High Human Development,0,1,0,1,5,1,4,4,4
+YEM,Yemen,0.48200000000000004,Low Human Development,0,0,1,0,4,4,1,3,2
+ZAF,South Africa,0.7176,High Human Development,1,2,3,2,4,6,7,8,6
+ZMB,Zambia,0.5631999999999999,Medium Human Development,0,0,1,0,3,2,0,5,8
+ZWE,Zimbabwe,0.5652,Medium Human Development,0,0,1,0,3,2,1,3,0

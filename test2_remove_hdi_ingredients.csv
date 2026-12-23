@@ -1,0 +1,5 @@
+Experiment,Orig_Features,Remaining_Features,Removed_Indicators,Orig_Purity,No_HDI_Purity,Purity_Change
+E1,1,0,UNDP_GNI_Per_Capita,0.7876,,
+E2,15,14,NY.GDP.PCAP.CD,0.7979,0.7979,0.0
+E3,40,35,"UNDP_Life_Expectancy, UNDP_School_Life_Expectancy, UNDP_Mean_Years_Schooling, NY.GDP.PCAP.CD, NY.GNP.MKTP.CD",0.6788,0.6321,-0.0466
+E4,68,60,"UNDP_Life_Expectancy, UNDP_School_Life_Expectancy, UNDP_Mean_Years_Schooling, UNDP_GNI_Per_Capita, NY.GDP.MKTP.CD, NY.GDP.MKTP.KD, NY.GDP.PCAP.CD, NY.GNP.MKTP.CD",0.5492,0.5337,-0.0155
